@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repoguard-lite"
+version = "0.1.0"
+description = "Local, dependency-free repository hygiene checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[project.scripts]
+repoguard = "repoguard.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["repoguard*"]
